@@ -1,7 +1,7 @@
-# Data Jobs Dashboard w/ power BI
+# Data Jobs Dashboard w/ Power BI
 
 ![my image](Images/Project_1_page_1.png)
-[Git Repository]()
+[Git Repository](https://github.com/Mary-Varf/Data-Jobs-Dashboard-Power-BI.git/Data_Jobs_Dashboard.pbix)
 
 ## Introduction
 
